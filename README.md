@@ -1,11 +1,11 @@
 # Hi there, I'm Srushti 👋
 
-### Data Engineer & AI Engineer | MSc Big Data — University of Warwick | Ex-Cognizant 3+ Years
+### Data Engineer| Breedon group plc | MSc Big Data — University of Warwick | Ex-Cognizant 3+ Years
 
-I'm a Data & AI Engineer based in the UK, passionate about building intelligent data systems that solve real business problems. With 3+ years at Cognizant delivering production pipelines and support for TSB Bank UK, IBM, and Accenture, and research experience at the University of Warwick, I bridge the gap between raw data and business impact. Currently building AI-powered applications using LangGraph, RAG pipelines, and LLMs while deepening expertise in cloud data engineering on AWS and Snowflake.
+I'm a Data & AI Engineer based in the UK, passionate about building intelligent data systems that solve real business problems. With 4+ years at Breedon group plc, University of Warwick and Cognizant delivering production pipelines and support for TSB Bank UK, IBM, and Accenture, and research experience at the University of Warwick, I bridge the gap between raw data and business impact. Currently building AI-powered applications using LangGraph, RAG pipelines, and LLMs while deepening expertise in cloud data engineering on AWS and Snowflake.
 
 - Building with **LangGraph, LangChain, Groq, ChromaDB, RAG**
-- Experienced in **Python, SQL, Spark, Airflow, AWS, Snowflake, Power BI**
+- Experienced in **Python, SQL, Spark, Airflow, Azure, Snowflake, Power BI**
 - Delivered pipelines for **TSB Bank UK**
 - MSc Big Data & Digital Futures — **University of Warwick**
 - Based in **United Kingdom**
